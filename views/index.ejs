@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<div class="hero">
+    <h1>Welcome to Student Course Registration</h1>
+    <p>Manage student registrations and course enrollments easily</p>
+    <div class="action-buttons">
+        <a href="/students/register" class="btn btn-primary">Register Student</a>
+        <a href="/courses/create" class="btn btn-secondary">Create Course</a>
+    </div>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <h2>Students</h2>
+        <p>View and manage all registered students</p>
+        <a href="/students" class="btn btn-outline">View Students</a>
+    </div>
+    <div class="feature-card">
+        <h2>Courses</h2>
+        <p>Browse available courses and enroll students</p>
+        <a href="/courses" class="btn btn-outline">View Courses</a>
+    </div>
+</div>
+
+<%- include('partials/footer') %>
+

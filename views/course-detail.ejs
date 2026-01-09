@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+
+<h1>Course Details: <%= course.courseCode %></h1>
+
+<div class="course-info">
+    <p><strong>Course Name:</strong> <%= course.courseName %></p>
+    <p><strong>Instructor:</strong> <%= course.instructor %></p>
+    <p><strong>Credits:</strong> <%= course.credits %></p>
+    <p><strong>Enrollment:</strong> <%= course.enrolled %> / <%= course.capacity %></p>
+    <p><strong>Available Spots:</strong> <%= course.capacity - course.enrolled %></p>
+</div>
+
+<a href="/courses" class="btn btn-secondary">Back to Courses</a>
+
+<%- include('partials/footer') %>
+

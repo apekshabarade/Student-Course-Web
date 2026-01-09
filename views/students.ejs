@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+
+<h1>All Students</h1>
+<a href="/students/register" class="btn btn-primary">Register New Student</a>
+
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Student ID</th>
+                <th>Courses Enrolled</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% if (students.length === 0) { %>
+                <tr>
+                    <td colspan="5" class="text-center">No students registered yet.</td>
+                </tr>
+            <% } else { %>
+                <% students.forEach(student => { %>
+                    <tr>
+                        <td><%= student.name %></td>
+                        <td><%= student.email %></td>
+                        <td><%= student.studentId %></td>
+                        <td><%= student.courses.length %></td>
+                        <td>
+                            <a href="/students/<%= student._id %>" class="btn btn-sm">View Details</a>
+                        </td>
+                    </tr>
+                <% }); %>
+            <% } %>
+        </tbody>
+    </table>
+</div>
+
+<%- include('partials/footer') %>
+

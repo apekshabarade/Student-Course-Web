@@ -1,0 +1,26 @@
+<%- include('partials/header') %>
+
+<h1>Register New Student</h1>
+
+<form method="POST" action="/students/register" class="form">
+    <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="studentId">Student ID:</label>
+        <input type="text" id="studentId" name="studentId" required>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Register Student</button>
+    <a href="/students" class="btn btn-secondary">Cancel</a>
+</form>
+
+<%- include('partials/footer') %>
+
